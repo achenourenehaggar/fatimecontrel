@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - Projet CC MTIC</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-form div {
+            margin-bottom: 15px;
+        }
+        .contact-form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+        }
+        .contact-form button {
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-title">
+                <span class="blue">Fatime</span> <span class="red">Ahmat</span>
+            </div>
+            <div class="header-logo">
+                <img src="logo.jpg" alt="ENASTIC">
+            </div>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="propos.html">À Propos</a></li>
+                <li><a href="portfolio.html">Portfolio / CV</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="main-wrapper">
+            <aside class="sidebar-left">
+                <h3>MODULES</h3>
+                <ul>
+                    <li><a href="#">HTML</a></li>
+                    <li><a href="#">CSS</a></li>
+                    <li><a href="#">PHP</a></li>
+                    <li><a href="#">JQUERY</a></li>
+                    <li><a href="#">AJAX</a></li>
+                    <li><a href="#">JAVASCRIPT</a></li>
+                    <li><a href="#">WEB DESIGN</a></li>
+                    <li><a href="#">E-COMMERCE</a></li>
+                </ul>
+            </aside>
+
+            <section class="content">
+                <article>
+                    <h2>Contactez-moi</h2>
+                    <p>Pour toute information complémentaire ou collaboration, n'hésitez pas à m'envoyer un message via le formulaire ci-dessous.</p>
+                    
+                    <form action="#" class="contact-form">
+                        <div>
+                            <label for="nom">Nom :</label>
+                            <input type="text" id="nom" required>
+                        </div>
+                        <div>
+                            <label for="email">Email :</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div>
+                            <label for="message">Message :</label>
+                            <textarea id="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit">Envoyer</button>
+                    </form>
+
+                    <h3 style="margin-top: 30px;">Suivez-moi</h3>
+                    <p>
+                        LinkedIn : <a href="#">linkedin.com/in/Fatimeahmat</a><br>
+                        GitHub : <a href="#">github.com/Fatimeahmat</a>
+                    </p>
+                </article>
+            </section>
+
+            <aside class="sidebar-right">
+                <div class="profile-box">
+                     <h3>ÉTUDIANT</h3>
+                    <img src="IMG_E2197.JPG" alt="Photo de profil">
+                    <div class="profile-info">
+                        <strong>Fatime Ahmat</strong><br>
+                        fatime.ahmat@email.com<br>
+                        ENASTIC - MTIC2<br>
+                        N'Djaména, Tchad
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <footer>
+            Projet Contrôle Continu - Méthodologie de Conception des Sites Web - Année 2025-2026
+        </footer>
+    </div>
+</body>
+</html>
